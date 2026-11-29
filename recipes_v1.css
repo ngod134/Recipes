@@ -1,0 +1,59 @@
+
+
+.recipes_selected_div {
+   display: grid;
+   grid-template-columns: 120px 300px;
+   align-items: center;
+}
+
+.recipes,
+.selected {
+   font-size: 30px;
+   margin-top: 15px;
+   margin-right: 15px;
+}
+
+.selected {
+   padding: 5px 15px 5px 15px;
+}
+
+/* Hides all recipe divs automatically without listing .div_recipes1, 2, 3... */
+.main_div > div {
+   visibility: hidden;
+}
+
+/* Styles every recipe list automatically without listing .ul_recipes1, 2, 3... */
+.main_div ul {
+   list-style-type: none;
+   position: absolute;
+   display: flex;
+   flex-direction: column;
+   gap: 8px;
+   top: 70px;
+   left: 5px;
+   padding: 10px 0;
+   width: 350px;
+   background-color: rgb(190, 186, 186);
+   font-size: 24px;
+}
+
+.strike_through {
+   text-decoration: line-through;
+}
+
+input {
+   height: 22px;
+   cursor: pointer; /* Shows a hand icon when hovering over the ingredient */
+}
+
+/* Overrides .main_div > div because it is placed lower in the file and has matching specificity */
+.main_div > div.visible_element {
+   visibility: visible;
+}
+
+.main_div label {
+   display: grid;
+   grid-template-columns: 50px 1fr;
+   align-items: center;
+   cursor: pointer; /* Shows a hand icon when hovering over the ingredient */
+}
