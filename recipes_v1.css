@@ -15,6 +15,7 @@
 
 .selected {
    padding: 5px 15px 5px 15px;
+   width: 400px;
 }
 
 /* Hides all recipe divs automatically without listing .div_recipes1, 2, 3... */
